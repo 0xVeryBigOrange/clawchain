@@ -26,11 +26,7 @@ export default function RootLayout({
 }) {
   return (
     <html lang="en">
-      <body className="antialiased">
-        {children}
-        {/* cross-project nav: https://github.com/0xVeryBigOrange/0xVeryBigOrange.github.io */}
-        <script src="https://0xverybigorange.github.io/nav.js" defer></script>
-      </body>
+      <body className="antialiased">{children}</body>
     </html>
   )
 }
